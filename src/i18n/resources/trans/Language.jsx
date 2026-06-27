@@ -1,0 +1,40 @@
+export const languageEn = {
+  namespace: "Namespace",
+  langCode: "Language Code",
+  vietnam: "Vietnamese",
+  vietnamTooltip: "Vietnamese Tooltip",
+  korea: "Korean",
+  koreaTooltip: "Korean Tooltip",
+  english: "English",
+  englishTooltip: "English Tooltip",
+  description: "Description",
+  namespaceRequired: "Namespace is required",
+  langCodeRequired: "Language Code is required",
+};
+export const languageVi = {
+  namespace: "Tên miền",
+  langCode: "Mã ngôn ngữ",
+  vietnam: "Tiếng Việt",
+  vietnamTooltip: "Gợi ý tiếng Việt",
+  korea: "Tiếng Hàn",
+  koreaTooltip: "Gợi ý tiếng Hàn",
+  english: "Tiếng Anh",
+  englishTooltip: "Gợi ý tiếng Anh",
+  description: "Mô tả",
+  namespaceRequired: "Tên miền là bắt buộc",
+  langCodeRequired: "Mã ngôn ngữ là bắt buộc",
+};
+
+export const languageKr = {
+  namespace: "네임스페이스",
+  langCode: "언어 코드",
+  vietnam: "베트남어",
+  vietnamTooltip: "베트남어 툴팁",
+  korea: "한국어",
+  koreaTooltip: "한국어 툴팁",
+  english: "영어",
+  englishTooltip: "영어 툴팁",
+  description: "설명",
+  namespaceRequired: "네임스페이스는 필수입니다",
+  langCodeRequired: "언어 코드는 필수입니다",
+};

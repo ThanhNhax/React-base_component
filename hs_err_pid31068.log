@@ -1,0 +1,253 @@
+#
+# There is insufficient memory for the Java Runtime Environment to continue.
+# Native memory allocation (mmap) failed to map 532676608 bytes. Error detail: G1 virtual space
+# Possible reasons:
+#   The system is out of physical RAM or swap space
+#   This process is running with CompressedOops enabled, and the Java Heap may be blocking the growth of the native heap
+# Possible solutions:
+#   Reduce memory load on the system
+#   Increase physical memory or swap space
+#   Check if swap backing store is full
+#   Decrease Java heap size (-Xmx/-Xms)
+#   Decrease number of Java threads
+#   Decrease Java thread stack sizes (-Xss)
+#   Set larger code cache with -XX:ReservedCodeCacheSize=
+#   JVM is running with Zero Based Compressed Oops mode in which the Java heap is
+#     placed in the first 32GB address space. The Java Heap base address is the
+#     maximum limit for the native heap growth. Please use -XX:HeapBaseMinAddress
+#     to set the Java Heap base and to place the Java Heap above 32GB virtual address.
+# This output file may be truncated or incomplete.
+#
+#  Out of Memory Error (os_windows.cpp:3825), pid=31068, tid=34432
+#
+# JRE version:  (17.0.12+1) (build )
+# Java VM: OpenJDK 64-Bit Server VM (17.0.12+1-b1207.37, mixed mode, sharing, tiered, compressed oops, compressed class ptrs, g1 gc, windows-amd64)
+# No core dump will be written. Minidumps are not enabled by default on client versions of Windows
+#
+
+---------------  S U M M A R Y ------------
+
+Command Line: git4idea.http.GitAskPassApp Username for 'https://git.thlone.vn': 
+
+Host: 12th Gen Intel(R) Core(TM) i5-12400, 12 cores, 31G,  Windows 11 , 64 bit Build 26100 (10.0.26100.8521)
+Time: Tue Jun 23 08:23:46 2026 SE Asia Standard Time elapsed time: 0.009447 seconds (0d 0h 0m 0s)
+
+---------------  T H R E A D  ---------------
+
+Current thread (0x000002d2d4e889a0):  JavaThread "Unknown thread" [_thread_in_vm, id=34432, stack(0x000000ede2200000,0x000000ede2300000)]
+
+Stack: [0x000000ede2200000,0x000000ede2300000]
+Native frames: (J=compiled Java code, j=interpreted, Vv=VM code, C=native code)
+V  [jvm.dll+0x689d89]
+V  [jvm.dll+0x84386a]
+V  [jvm.dll+0x8454ee]
+V  [jvm.dll+0x845b53]
+V  [jvm.dll+0x24a56f]
+V  [jvm.dll+0x686ad9]
+V  [jvm.dll+0x67b3da]
+V  [jvm.dll+0x30b15b]
+V  [jvm.dll+0x312646]
+V  [jvm.dll+0x36288e]
+V  [jvm.dll+0x362acf]
+V  [jvm.dll+0x2e125c]
+V  [jvm.dll+0x2e21b4]
+V  [jvm.dll+0x81420b]
+V  [jvm.dll+0x370618]
+V  [jvm.dll+0x7f2b45]
+V  [jvm.dll+0x3f4aaf]
+V  [jvm.dll+0x3f6661]
+C  [jli.dll+0x528f]
+C  [ucrtbase.dll+0x2cd30]
+C  [KERNEL32.DLL+0x2e957]
+C  [ntdll.dll+0x87c1c]
+
+
+---------------  P R O C E S S  ---------------
+
+Threads class SMR info:
+_java_thread_list=0x00007ffaf8aa5fd8, length=0, elements={
+}
+
+Java Threads: ( => current thread )
+
+Other Threads:
+  0x000002d2d4f389c0 GCTaskThread "GC Thread#0" [stack: 0x000000ede2300000,0x000000ede2400000] [id=38356]
+  0x000002d2fa90ccd0 ConcurrentGCThread "G1 Main Marker" [stack: 0x000000ede2400000,0x000000ede2500000] [id=37568]
+  0x000002d2fa90d750 ConcurrentGCThread "G1 Conc#0" [stack: 0x000000ede2500000,0x000000ede2600000] [id=12904]
+
+[error occurred during error reporting (printing all threads), id 0xc0000005, EXCEPTION_ACCESS_VIOLATION (0xc0000005) at pc=0x00007ffaf8251ae7]
+
+VM state: not at safepoint (not fully initialized)
+
+VM Mutex/Monitor currently owned by a thread:  ([mutex/lock_event])
+[0x000002d2d2abaf30] Heap_lock - owner thread: 0x000002d2d4e889a0
+
+Heap address: 0x0000000604000000, size: 8128 MB, Compressed Oops mode: Zero based, Oop shift amount: 3
+
+CDS archive(s) mapped at: [0x0000000000000000-0x0000000000000000-0x0000000000000000), size 0, SharedBaseAddress: 0x0000000800000000, ArchiveRelocationMode: 1.
+Narrow klass base: 0x0000000000000000, Narrow klass shift: 0, Narrow klass range: 0x0
+
+GC Precious Log:
+<Empty>
+
+Heap:
+ garbage-first heap   total 0K, used 0K [0x0000000604000000, 0x0000000800000000)
+  region size 4096K, 0 young (0K), 0 survivors (0K)
+ Metaspace       used 0K, committed 0K, reserved 0K
+  class space    used 0K, committed 0K, reserved 0K
+
+Heap Regions: E=young(eden), S=young(survivor), O=old, HS=humongous(starts), HC=humongous(continues), CS=collection set, F=free, OA=open archive, CA=closed archive, TAMS=top-at-mark-start (previous, next)
+
+Card table byte_map: [0x000002d2e8b40000,0x000002d2e9b20000] _byte_map_base: 0x000002d2e5b20000
+
+Marking Bits (Prev, Next): (CMBitMap*) 0x000002d2d4f38fe0, (CMBitMap*) 0x000002d2d4f39020
+ Prev Bits: [0x000002d2eab00000, 0x000002d2f2a00000)
+ Next Bits: [0x000002d2f2a00000, 0x000002d2fa900000)
+
+GC Heap History (0 events):
+No events
+
+Dll operation events (1 events):
+Event: 0.005 Loaded shared library C:\Program Files\JetBrains\IntelliJ IDEA 2024.1.4\jbr\bin\java.dll
+
+Deoptimization events (0 events):
+No events
+
+Classes loaded (0 events):
+No events
+
+Classes unloaded (0 events):
+No events
+
+Classes redefined (0 events):
+No events
+
+Internal exceptions (0 events):
+No events
+
+VM Operations (0 events):
+No events
+
+Events (0 events):
+No events
+
+
+Dynamic libraries:
+0x00007ff798e50000 - 0x00007ff798e5a000 	C:\Program Files\JetBrains\IntelliJ IDEA 2024.1.4\jbr\bin\java.exe
+0x00007ffc24700000 - 0x00007ffc24966000 	C:\WINDOWS\SYSTEM32\ntdll.dll
+0x00007ffc23af0000 - 0x00007ffc23bb9000 	C:\WINDOWS\System32\KERNEL32.DLL
+0x00007ffc21bc0000 - 0x00007ffc21fba000 	C:\WINDOWS\System32\KERNELBASE.dll
+0x00007ffc21990000 - 0x00007ffc21adc000 	C:\WINDOWS\System32\ucrtbase.dll
+0x00007ffbde070000 - 0x00007ffbde087000 	C:\Program Files\JetBrains\IntelliJ IDEA 2024.1.4\jbr\bin\jli.dll
+0x00007ffc22fe0000 - 0x00007ffc231a7000 	C:\WINDOWS\System32\USER32.dll
+0x00007ffc0ef50000 - 0x00007ffc0f1e2000 	C:\WINDOWS\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.26100.8521_none_3e08b75ce33403b3\COMCTL32.dll
+0x00007ffc21b90000 - 0x00007ffc21bb7000 	C:\WINDOWS\System32\win32u.dll
+0x00007ffc0fc80000 - 0x00007ffc0fc9b000 	C:\Program Files\JetBrains\IntelliJ IDEA 2024.1.4\jbr\bin\VCRUNTIME140.dll
+0x00007ffc23de0000 - 0x00007ffc23e0b000 	C:\WINDOWS\System32\GDI32.dll
+0x00007ffc23e50000 - 0x00007ffc23ef9000 	C:\WINDOWS\System32\msvcrt.dll
+0x00007ffc22340000 - 0x00007ffc2246b000 	C:\WINDOWS\System32\gdi32full.dll
+0x00007ffc21ae0000 - 0x00007ffc21b83000 	C:\WINDOWS\System32\msvcp_win.dll
+0x00007ffc23e10000 - 0x00007ffc23e42000 	C:\WINDOWS\System32\IMM32.DLL
+0x00007ffc0f850000 - 0x00007ffc0f85c000 	C:\Program Files\JetBrains\IntelliJ IDEA 2024.1.4\jbr\bin\vcruntime140_1.dll
+0x00007ffbceda0000 - 0x00007ffbcee2d000 	C:\Program Files\JetBrains\IntelliJ IDEA 2024.1.4\jbr\bin\msvcp140.dll
+0x00007ffaf7f60000 - 0x00007ffaf8bea000 	C:\Program Files\JetBrains\IntelliJ IDEA 2024.1.4\jbr\bin\server\jvm.dll
+0x00007ffc23d20000 - 0x00007ffc23dd6000 	C:\WINDOWS\System32\ADVAPI32.dll
+0x00007ffc22480000 - 0x00007ffc2252a000 	C:\WINDOWS\System32\sechost.dll
+0x00007ffc22cf0000 - 0x00007ffc22e08000 	C:\WINDOWS\System32\RPCRT4.dll
+0x00007ffc24620000 - 0x00007ffc246a0000 	C:\WINDOWS\System32\WS2_32.dll
+0x00007ffc217f0000 - 0x00007ffc2184e000 	C:\WINDOWS\SYSTEM32\POWRPROF.dll
+0x00007ffc16890000 - 0x00007ffc168c6000 	C:\WINDOWS\SYSTEM32\WINMM.dll
+0x00007ffc0f980000 - 0x00007ffc0f98b000 	C:\WINDOWS\SYSTEM32\VERSION.dll
+0x00007ffc217d0000 - 0x00007ffc217e4000 	C:\WINDOWS\SYSTEM32\UMPDC.dll
+0x00007ffc206e0000 - 0x00007ffc206fb000 	C:\WINDOWS\SYSTEM32\kernel.appcore.dll
+0x00007ffc1ad30000 - 0x00007ffc1ad3a000 	C:\Program Files\JetBrains\IntelliJ IDEA 2024.1.4\jbr\bin\jimage.dll
+0x00007ffc0c650000 - 0x00007ffc0c892000 	C:\WINDOWS\SYSTEM32\DBGHELP.DLL
+0x00007ffc24290000 - 0x00007ffc24613000 	C:\WINDOWS\System32\combase.dll
+0x00007ffc22ea0000 - 0x00007ffc22f79000 	C:\WINDOWS\System32\OLEAUT32.dll
+0x00007ffbec720000 - 0x00007ffbec75b000 	C:\WINDOWS\SYSTEM32\dbgcore.DLL
+0x00007ffc22140000 - 0x00007ffc221e8000 	C:\WINDOWS\System32\bcryptPrimitives.dll
+0x00007ffbe5c70000 - 0x00007ffbe5c95000 	C:\Program Files\JetBrains\IntelliJ IDEA 2024.1.4\jbr\bin\java.dll
+
+dbghelp: loaded successfully - version: 4.0.5 - missing functions: none
+symbol engine: initialized successfully - sym options: 0x614 - pdb path: .;C:\Program Files\JetBrains\IntelliJ IDEA 2024.1.4\jbr\bin;C:\WINDOWS\SYSTEM32;C:\WINDOWS\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.26100.8521_none_3e08b75ce33403b3;C:\Program Files\JetBrains\IntelliJ IDEA 2024.1.4\jbr\bin\server
+
+VM Arguments:
+java_command: git4idea.http.GitAskPassApp Username for 'https://git.thlone.vn': 
+java_class_path (initial): C:/Program Files/JetBrains/IntelliJ IDEA 2024.1.4/plugins/vcs-git/lib/git4idea-rt.jar;C:/Program Files/JetBrains/IntelliJ IDEA 2024.1.4/lib/externalProcess-rt.jar
+Launcher Type: SUN_STANDARD
+
+[Global flags]
+     intx CICompilerCount                          = 4                                         {product} {ergonomic}
+     uint ConcGCThreads                            = 3                                         {product} {ergonomic}
+     uint G1ConcRefinementThreads                  = 10                                        {product} {ergonomic}
+   size_t G1HeapRegionSize                         = 4194304                                   {product} {ergonomic}
+    uintx GCDrainStackTargetSize                   = 64                                        {product} {ergonomic}
+   size_t InitialHeapSize                          = 532676608                                 {product} {ergonomic}
+   size_t MarkStackSize                            = 4194304                                   {product} {ergonomic}
+   size_t MaxHeapSize                              = 8522825728                                {product} {ergonomic}
+   size_t MinHeapDeltaBytes                        = 4194304                                   {product} {ergonomic}
+   size_t MinHeapSize                              = 8388608                                   {product} {ergonomic}
+    uintx NonNMethodCodeHeapSize                   = 5839372                                {pd product} {ergonomic}
+    uintx NonProfiledCodeHeapSize                  = 122909434                              {pd product} {ergonomic}
+    uintx ProfiledCodeHeapSize                     = 122909434                              {pd product} {ergonomic}
+    uintx ReservedCodeCacheSize                    = 251658240                              {pd product} {ergonomic}
+     bool SegmentedCodeCache                       = true                                      {product} {ergonomic}
+   size_t SoftMaxHeapSize                          = 8522825728                             {manageable} {ergonomic}
+     bool UseCompressedClassPointers               = true                           {product lp64_product} {ergonomic}
+     bool UseCompressedOops                        = true                           {product lp64_product} {ergonomic}
+     bool UseG1GC                                  = true                                      {product} {ergonomic}
+     bool UseLargePagesIndividualAllocation        = false                                  {pd product} {ergonomic}
+
+Logging:
+Log output configuration:
+ #0: stdout all=warning uptime,level,tags
+ #1: stderr all=off uptime,level,tags
+
+Environment Variables:
+JAVA_HOME=C:\Program Files\Eclipse Adoptium\jdk-17.0.19.10-hotspot
+PATH=C:/Program Files/Git/mingw64/libexec/git-core;C:/Program Files/Git/mingw64/libexec/git-core;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\bin;C:\Users\PC\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.19.10-hotspot\bin;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Program Files\Microsoft MPI\Bin\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files (x86)\Microsoft SQL Server\160\Tools\Binn\;C:\Program Files\Microsoft SQL Server\160\Tools\Binn\;C:\Program Files\Microsoft SQL Server\160\DTS\Binn\;C:\Program Files (x86)\Microsoft SQL Server\160\DTS\Binn\;C:\Program Files\Git\cmd;C:\Program Files\TortoiseGit\bin;C:\Users\PC\AppData\Roaming\nvm;C:\Program Files\nodejs;D:\flutter\bin;C:\Program Files\Microsoft SQL Server\130\Tools\Binn\;C:\ProgramData\chocolatey\bin;C:\Program Files (x86)\clojure\;C:\Program Files\TortoiseSVN\bin;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Users\PC\AppData\Local\Android\Sdk\tools;C:\Users\PC\AppData\Local\Microsoft\WindowsApps;C:\Users\PC\.dotnet\tools;C:\Users\PC\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\PC\AppData\Roaming\nvm;C:\Program Files\nodejs;C:\Program Files\Java\jre1.8.0_431\bin\java.exe;C:\Program Files\LibreOffice\program;D:\flutter\bin;C:\Users\PC\AppData\Local\Microsoft\WindowsApps;C:\Users\PC\.dotnet\tools;D:\Kiro\bin;D:\Antigravity\bin;C:\Users\PC\AppData\Local\Android\Sdk\platform-tools
+USERNAME=PC
+DISPLAY=:0.0
+LC_ALL=en_US.UTF-8
+TERM=xterm-256color
+TMPDIR=C:\Users\PC\AppData\Local\Temp
+OS=Windows_NT
+PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 151 Stepping 5, GenuineIntel
+TMP=C:\Users\PC\AppData\Local\Temp
+TEMP=C:\Users\PC\AppData\Local\Temp
+
+
+
+Periodic native trim disabled
+
+JNI global refs:
+JNI global refs: 0, weak refs: 0
+
+JNI global refs memory usage: 0, weak refs: 0
+
+Process memory usage:
+Resident Set Size: 13352K (0% of 33289648K total physical memory with 1315392K free physical memory)
+
+OOME stack traces (most recent first):
+Classloader memory used:
+
+
+---------------  S Y S T E M  ---------------
+
+OS:
+ Windows 11 , 64 bit Build 26100 (10.0.26100.8521)
+OS uptime: 7 days 14:15 hours
+Hyper-V role detected
+
+CPU: total 12 (initial active 12) (6 cores per cpu, 2 threads per core) family 6 model 151 stepping 5 microcode 0x32, cx8, cmov, fxsr, ht, mmx, 3dnowpref, sse, sse2, sse3, ssse3, sse4.1, sse4.2, popcnt, lzcnt, tsc, tscinvbit, avx, avx2, aes, erms, clmul, bmi1, bmi2, adx, sha, fma, vzeroupper, clflush, clflushopt, clwb, hv
+Processor Information for all 12 processors :
+  Max Mhz: 2500, Current Mhz: 2500, Mhz Limit: 2500
+
+Memory: 4k page, system-wide physical 32509M (1284M free)
+TotalPageFile size 59561M (AvailPageFile size 491M)
+current process WorkingSet (physical memory assigned to process): 13M, peak: 13M
+current process commit charge ("private bytes"): 65M, peak: 572M
+
+vm_info: OpenJDK 64-Bit Server VM (17.0.12+1-b1207.37) for windows-amd64 JRE (17.0.12+1-b1207.37), built on 2024-09-25 by "builduser" with MS VC++ 16.10 / 16.11 (VS2019)
+
+END.

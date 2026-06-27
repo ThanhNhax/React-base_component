@@ -1,0 +1,6 @@
+/*# sourceMappingURL=index.css.map */
+
+@import "tailwindcss"; 
+@tailwind base;
+@tailwind components;
+@tailwind utilities;

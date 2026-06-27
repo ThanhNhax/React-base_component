@@ -1,81 +1,46 @@
-# The React specific part of Theme Selector implementation
+# React Enterprise Starter Kit (Shadcn + TanStack)
 
-The [variables.css](react/src/themes/generated/variables.css) should be declared in [main.js](react/src/App.js) file. 
-The following configuration row should be deleted: `"postinstall": "npm run build-themes"` from [package.json](react/package.json) 
-Themes and icons should be added to [public](react/public) folder. Themes should be imported in [index.html](react/public/index.html) using the following syntax:
+Welcome to the React Enterprise Starter Kit! This boilerplate is designed for rapid development of commercial-grade admin dashboards and enterprise web applications.
+
+## Key Features
+
+- **Auth Xịn (Role-Based Access Control):** Tích hợp sẵn hệ thống đăng nhập, phân quyền người dùng và quản lý Menu động (kế thừa từ logic vững chắc của bản DevExtreme).
+- **Giao diện cực mượt với Shadcn/ui:** Các component UI được xây dựng trên nền tảng Tailwind CSS v4 mới nhất và Radix UI, mang lại trải nghiệm tối giản, hiện đại và tùy biến cao.
+- **Quản lý dữ liệu lớn bằng TanStack Table:** Loại bỏ sự cồng kềnh của DevExpress/DevExtreme, thay bằng bảng dữ liệu TanStack Table siêu nhẹ, render cực nhanh với hàng ngàn bản ghi.
+- **State Management tối ưu:** Tích hợp sẵn Redux Toolkit cho Global State và React Query (TanStack Query) cho Data Fetching/Caching.
+- **Sẵn sàng để bán (Commercial Ready):** Codebase sạch sẽ, cấu trúc file khoa học, dễ dàng nhân bản và mở rộng cho nhiều dự án khác nhau.
+
+## Quick Start
+
+### 1. Cài đặt thư viện
+Chạy lệnh sau để cài đặt toàn bộ package (chúng tôi đã dọn sạch các thư viện DevExtreme thừa thãi):
+```bash
+npm install
 ```
-<link rel="stylesheet" href="%PUBLIC_URL%/dx.material.blue.light.css"/>
+
+### 2. Cài đặt @tanstack/react-table (Nếu chưa có)
+Vì dự án đã chuyển đổi hoàn toàn sang TanStack Table, hãy đảm bảo bạn đã cài đặt nó:
+```bash
+npm install @tanstack/react-table
 ```
 
+### 3. Cấu hình môi trường (Environment)
+Copy file `.env.example` thành `.env` (hoặc cấu hình trực tiếp `window.CONFIG` trong `/public/config.js`) và điền các API endpoint tương ứng của bạn.
 
-# Getting Started with Create React App
+### 4. Khởi chạy dự án
+Chạy môi trường phát triển (Development):
+```bash
+npm run dev
+```
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Truy cập `http://localhost:5173/` để xem kết quả.
 
-## Available Scripts
+## Hướng dẫn Map Data từ DevExtreme cũ
 
-In the project directory, you can run:
+Để tiện cho quá trình chuyển đổi (migration), toàn bộ thư mục `src/pages/` cũ đã được chúng tôi cất gọn vào thư mục `src/_pages_old/`. 
+Bạn chỉ cần mở các file cũ ra, lấy logic API và cấu hình Column cũ, sau đó áp dụng vào Component `<DataTable>` mới nằm ở `src/components/ui/data-table.jsx`.
 
-### `npm start`
+Bạn có thể tham khảo trực tiếp trang **Demo TanStack Table** ở Menu bên trái để xem cách hoạt động!
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
-
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
-
-### `npm test`
-
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
-
-### `npm run build`
-
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
-# React-base_component
+---
+*Happy Coding! Được thiết kế theo quy trình cuốn chiếu 6 đêm siêu tốc.*

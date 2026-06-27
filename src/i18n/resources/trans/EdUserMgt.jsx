@@ -1,0 +1,51 @@
+import { commonEn, commonKr, commonVi } from "./common";
+export const EdUserMgtEn = {
+  title: "ED User Management",
+  save: "Save",
+  change: "Change",
+  dept: "Department Name",
+  cleanUp: "Employee Code",
+  name: "Employee Name",
+  loginID: "Login ID",
+  employmentStatus: "ED Use YN",
+  useYN: "Use YN",
+  empCode: "Employee Code",
+  userName: "User Name",
+  empName: "Employee Name",
+  edUseYN: "ED Use YN",
+  ...commonEn,
+};
+
+export const EdUserMgtKr = {
+  title: "ED 사용자 관리",
+  save: "저장",
+  change: "변경하기",
+  dept: "부서명",
+  cleanUp: "사원번호",
+  name: "사원명",
+  loginID: "로그인ID",
+  employmentStatus: "재직상태",
+  useYN: "사용여부",
+  empCode: "사원번호",
+  userName: "사용자 이름",
+  empName: "직원이름",
+  edUseYN: "ED 사용여부",
+  ...commonKr,
+};
+
+export const EdUserMgtVi = {
+  title: "Quản lý người dùng ED",
+  save: "Lưu",
+  change: "Thay đổi",
+  dept: "Tên phòng ban",
+  cleanUp: "Mã nhân viên",
+  name: "Tên nhân viên",
+  loginID: "Mã đăng nhập",
+  employmentStatus: "Sử dụng ED",
+  useYN: "Sử dụng ED",
+  empCode: "Mã nhân viên",
+  userName: "Tên người dùng",
+  empName: "Tên nhân viên",
+  edUseYN: "Hoạt động",
+  ...commonVi,
+};

@@ -1,0 +1,1 @@
+export { default as ShadcnLayout } from './shadcn-layout/ShadcnLayout';
